@@ -1,26 +1,33 @@
-1. Contexto: Crie um protótipo de app Android para o Le Classic Pilates, estúdio de Pilates Clássico com aulas individuais e personalizadas com a instrutora Alessandra Ferro.
+1. Contexto: Crie um protótipo navegável de app Android para o Le Classic Pilates, estúdio de Pilates Clássico na Asa Norte, em Brasília, com aulas individuais e personalizadas com a instrutora Alessandra Ferro, usando os aparelhos originais do método.
 
-2. Público: alunos do estúdio.
+2. Público: alunos do estúdio, adultos que buscam tratamento, alívio de dores e bem-estar físico e mental. Nem todos têm intimidade com aplicativos, então tudo deve ser óbvio à primeira vista.
 
-3. Objetivo: agendar uma aula em menos de 1 minuto, com poucos cliques e de forma intuitiva.
+3. Objetivo: o aluno deve conseguir agendar uma aula em menos de 1 minuto, com poucos toques e sem precisar de ajuda.
 
-4. Fluxo: 4 telas, uma tarefa por tela: Início → Data → Horário → Confirmação.
+4. Fluxo: 4 telas, uma tarefa por tela, todas conectadas como protótipo navegável:
+Início → Data → Horário → Confirmação → volta ao Início, já mostrando a aula agendada.
+- Em Data, Horário e Confirmação há um botão de voltar no topo e a opção de cancelar o agendamento.
+- Mostre em que etapa o aluno está (ex.: "Etapa 1 de 3").
 
 5. Conteúdo:
-- Início: próxima aula agendada (com opções de remarcar e cancelar) e o botão "Agendar aula";
-- Data: calendário com os dias passados bloqueados;
-- Horário: horários livres no dia escolhido;
-- Confirmação: resumo da aula e mensagem de sucesso.
+- Início: saudação com o nome do aluno (ex.: "Olá, Ana"); cartão "Próxima aula" com data, horário e instrutora, e as ações "Remarcar" e "Cancelar"; botão principal "Agendar aula". Quando não houver aula agendada, o cartão mostra "Você não tem aulas agendadas".
+- Data: título "Escolha a data"; calendário do mês com o dia de hoje destacado e os dias passados ou sem aula bloqueados; botão "Continuar", desabilitado até um dia ser escolhido.
+- Horário: título "Escolha o horário", com a data escolhida logo abaixo; horários livres em botões selecionáveis e horários ocupados em cinza; se o dia não tiver horários, mostre "Sem horários neste dia" e a opção de escolher outra data; botão "Continuar".
+- Confirmação: resumo da aula (data, horário e instrutora) e o botão "Confirmar agendamento". Depois de confirmar, mostre "Aula agendada!" com um ícone de confirmação e o botão "Voltar ao início".
 
 6. Estilo:
 - visual clean e minimalista, que transmita calma, bem-estar e saúde, como a essência do estúdio;
-- cores: fundo bem claro #FAF9F6, cartões em #E9E7DF, botões em #003A70, texto em #101820 e detalhes em #C8B79D e #BECDD6;
-- fontes: Familjen Grotesk nos textos e Georgia nos destaques;
-- siga os princípios de design (contraste, hierarquia, alinhamento, margens e equilíbrio), as heurísticas de usabilidade e o Samsung One UI (ações na parte inferior, um único estilo de botão por tela, no máximo 3 botões na app bar e margens de 24dp).
+- cores: fundo #FAF9F6, cartões #E9E7DF, botões #003A70, texto #101820 e detalhes #C8B79D e #BECDD6;
+- fontes: Familjen Grotesk nos títulos e textos; Georgia apenas nos destaques;
+- um título por tela e um único botão principal, sempre com o mesmo estilo, na parte inferior e com a largura da tela;
+- siga os princípios de design (contraste, hierarquia, alinhamento, margens e equilíbrio) e as heurísticas de usabilidade: feedback visual ao tocar, opções indisponíveis visíveis em cinza e linguagem do usuário;
+- siga o Samsung One UI: área de leitura no topo e ações na parte inferior, margens laterais de 24dp, áreas de toque de no mínimo 48dp e, se houver barra de navegação inferior, de 3 a 5 botões.
 
 7. Restrições:
+- tela Android de 360 × 800;
 - mostre só as informações essenciais;
 - sem frases explicativas acima dos botões: o título da tela e o texto do botão já indicam a ação;
 - informações extras ficam atrás de um ícone (i);
-- textos em português do Brasil, curtos e diretos;
-- contraste mínimo de 4,5:1 entre texto e fundo.
+- textos em português do Brasil, curtos e diretos, usando sempre os mesmos termos ("aula", "agendar");
+- contraste mínimo de 4,5:1 entre texto e fundo e textos com no mínimo 16 sp;
+- não crie nada fora deste fluxo (pagamento, cadastro, chat ou outras telas).
